@@ -35,6 +35,3 @@
 <a href="https://ranno1fan.straw.page/"><img width="150" height="150"   alt="Stab_Ability" src="https://github.com/user-attachments/assets/83967025-8d54-41fd-954f-c49c7881b399" /></a>
 
  $${\color{red}⠀ㅤㅤ ⠀𝓡𝘦𝘯𝘵𝘳𝘺⠀ ㅤㅤㅤ⠀⠀ ⠀𝓐𝘵𝘢𝘣𝘰𝘰𝘬 ⠀ ㅤㅤㅤㅤㅤ𝓢𝘵𝘳𝘢𝘸𝘱𝘢𝘨𝘦⠀ㅤㅤㅤㅤ𝓜ypartner}$$
-
-<div align="center">
-<a href="https://hits.sh/github.com/WhiteLament/"><img alt="Hits" src="https://hits.sh/github.com/WhiteLament.svg?label=Blood%20bags&extraCount=180&color=a03a27"/></a>
