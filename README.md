@@ -23,6 +23,8 @@
 
 <a href="https://hits.sh/github.com/WhiteLament/"><img alt="Hits" src="https://hits.sh/github.com/WhiteLament.svg?style=for-the-badge&label=Library%20Invitation&extraCount=519&color=232939"/></a> <a href="https://hits.sh/github.com/WhiteLament/"><img alt="Hits" src="https://hits.sh/github.com/WhiteLament.svg?style=for-the-badge&label=Rampage%20kill&extraCount=99999&color=471424"/></a>
 
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ahkf2r3d36gp62mkyzmloihpoe&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+
 <img width="550" height="250" alt="Untitled370_20261227154705" src="https://github.com/user-attachments/assets/43b6d068-cdd6-48d3-9c0f-77e3bc88c1c8" />
 
 
