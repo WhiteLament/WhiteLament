@@ -27,12 +27,16 @@
 
 
 <div align="center">
-<a href="https://rentry.co/whitelament"><img width="150" height="150"  alt="Enstrangle" src="https://github.com/user-attachments/assets/c6ce9c87-559a-4b41-8674-46c7b3905360" /></a>
-  <a href="https://whitelament.atabook.org"><img width="150" height="150"  alt="AbilityIcon_BurrowingGolem" src="https://github.com/user-attachments/assets/e930665c-16b0-4429-91e0-f79b205fbc22" /></a>
-<a href="https://whitelament.straw.page/"><img width="150" height="150"   alt="Perforating" src="https://github.com/user-attachments/assets/d74077b5-3ed5-4d68-933a-7f01f4a51135" /></a>
-<a href="https://ranno1fan.straw.page/"><img width="150" height="150"   alt="Stab_Ability" src="https://github.com/user-attachments/assets/83967025-8d54-41fd-954f-c49c7881b399" /></a>
+<a href="https://rentry.co/whitelament"><img width="150" height="150" alt="Untitled369_20261227155556" src="https://github.com/user-attachments/assets/d840db1d-9976-4c74-b541-692f7c149124" /></a>
+  <a href="https://whitelament.atabook.org"><img width="150" height="150" alt="Untitled369_20261227155740" src="https://github.com/user-attachments/assets/f6923d3f-0f8e-4793-a9d7-44f0426a9b57" /></a>
+<a href="https://whitelament.straw.page/"><img width="150" height="150" alt="Untitled369_20261227155751" src="https://github.com/user-attachments/assets/ea845448-6d0a-467d-b3ca-09dab6248ef1" /></a>
+<a href="https://ranno1fan.straw.page/"><img width="150" height="150" alt="Untitled369_20261227155830" src="https://github.com/user-attachments/assets/c0a11a18-4c40-44cb-8983-ec3ea0618478" /></a>
 
- $${\color{red}⠀ㅤㅤ ⠀𝓡𝘦𝘯𝘵𝘳𝘺⠀ ㅤㅤㅤ⠀⠀ ⠀𝓐𝘵𝘢𝘣𝘰𝘰𝘬 ⠀ ㅤㅤㅤㅤㅤ𝓢𝘵𝘳𝘢𝘸𝘱𝘢𝘨𝘦⠀ㅤㅤㅤㅤ𝓜ypartner}$$
+ $${\color{blue}⠀ㅤㅤ ⠀𝓡𝘦𝘯𝘵𝘳𝘺⠀ ㅤㅤㅤ⠀⠀ ⠀𝓐𝘵𝘢𝘣𝘰𝘰𝘬 ⠀ ㅤㅤㅤㅤㅤ𝓢𝘵𝘳𝘢𝘸𝘱𝘢𝘨𝘦⠀ㅤㅤㅤㅤ𝓜ypartner}$$
 
 <div align°"center">
 <a href="https://hits.sh/github.com/WhiteLament/"><img alt="Hits" src="https://hits.sh/github.com/WhiteLament.svg?label=Blood%20bags&extraCount=180&color=a03a27"/></a>
+
+
+
+
