@@ -11,12 +11,12 @@
 <table>
   <tr>
     <td>
-      <img src="https://github.com/user-attachments/assets/31abdf59-5bfe-425b-8536-471a28bbe3d3" alt="Photo" width="200">
+      <img width="200" height="200" alt="Untitled369_20261227161301" src="https://github.com/user-attachments/assets/134f8492-98c3-4ef3-b690-1acc4862d7ff" />
       <br>
       <details> <summary>DNI</summary> Mostly basic dni, under 13, faking illness, homophobic. </details>
     </td>
     <td>
-      <img src="https://github.com/user-attachments/assets/33483c6f-c6fc-40b0-8bc2-c4ff11df137c" alt="Photo" width="200">
+       <img width="200<img width="200" height="512" alt="Untitled369_20261227161246" src="https://github.com/user-attachments/assets/98526ffc-fc37-4e4f-9b7b-6c8b5b7707a5" />
       <br>
       <details> <summary>Info</summary> Rein 17yr he/him 583sx/sp sword enthusiast self proclaim Vampire (/Rajaiblis) . in most fandom, i lurk in every franchise. (MMO)RPG, horror and rhythm game enjoyer. found footage horror glazer, I'm in the index trust hermes pass me that prescript. Venomshank user. Angelica #1 glazer </details>
     </td>
