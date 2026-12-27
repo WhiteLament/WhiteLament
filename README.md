@@ -21,7 +21,7 @@
   </tr>
 </table>
 
-<a href="https://hits.sh/github.com/WhiteLament/"><img alt="Hits" src="https://hits.sh/github.com/WhiteLament.svg?label=Library%20invintation&extraCount=519&color=1a1c25"/></a>
+<a href="https://hits.sh/github.com/WhiteLament/"><img alt="Hits" src="https://hits.sh/github.com/WhiteLament.svg?style=for-the-badge&label=Library%20Invitation&extraCount=519&color=232939"/></a> <a href="https://hits.sh/github.com/WhiteLament/"><img alt="Hits" src="https://hits.sh/github.com/WhiteLament.svg?style=for-the-badge&label=Rampage%20kill&extraCount=99999&color=471424"/></a>
 
 <img width="550" height="250" alt="Untitled370_20261227154705" src="https://github.com/user-attachments/assets/43b6d068-cdd6-48d3-9c0f-77e3bc88c1c8" />
 
