@@ -21,6 +21,8 @@
   </tr>
 </table>
 
+<a href="https://hits.sh/github.com/WhiteLament/"><img alt="Hits" src="https://hits.sh/github.com/WhiteLament.svg?label=Library%20invintation&extraCount=519&color=1a1c25"/></a>
+
 <img width="550" height="250" alt="Untitled370_20261227154705" src="https://github.com/user-attachments/assets/43b6d068-cdd6-48d3-9c0f-77e3bc88c1c8" />
 
 
@@ -31,10 +33,4 @@
 <a href="https://ranno1fan.straw.page/"><img width="150" height="150" alt="Untitled369_20261227155830" src="https://github.com/user-attachments/assets/c0a11a18-4c40-44cb-8983-ec3ea0618478" /></a>
 
  $${\color{blue}⠀ㅤㅤ ⠀𝓡𝘦𝘯𝘵𝘳𝘺⠀ ㅤㅤㅤ⠀⠀ ⠀𝓐𝘵𝘢𝘣𝘰𝘰𝘬 ⠀ ㅤㅤㅤㅤㅤ𝓢𝘵𝘳𝘢𝘸𝘱𝘢𝘨𝘦⠀ㅤㅤㅤㅤ𝓜ypartner}$$
-
-<div align°"center">
-<a href="https://hits.sh/github.com/WhiteLament/"><img alt="Hits" src="https://hits.sh/github.com/WhiteLament.svg?label=Blood%20bags&extraCount=180&color=a03a27"/></a>
-
-
-
 
