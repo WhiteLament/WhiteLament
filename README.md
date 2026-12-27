@@ -2,10 +2,8 @@
 <a href="https://github.com/Tembluudud"><img width="624" height="92" alt="cooltext518072153843538" src="https://github.com/user-attachments/assets/e8c3c8fe-0df5-4126-8207-717539a444a9"/></a>
 
 
-<img width="1500" height="500" alt="Untitled351_20261122220715" src="https://github.com/user-attachments/assets/61b067ea-c884-4d45-aa26-c36e78118977" />
-
 <div align="center">
-<img width="150" height="20" alt="0021-vampirefangs" src="https://github.com/user-attachments/assets/107d41d4-c4fd-49ca-9650-4a3427615118" />
+<img width="1500" height="400" alt="Untitled370_20261227153258" src="https://github.com/user-attachments/assets/450f0b42-e2f9-4843-a4fb-e54b16365da0" />
 
 
 <table>
@@ -16,14 +14,14 @@
       <details> <summary>DNI</summary> Mostly basic dni, under 13, faking illness, homophobic. </details>
     </td>
     <td>
-       <img width="200<img width="200" height="512" alt="Untitled369_20261227161246" src="https://github.com/user-attachments/assets/98526ffc-fc37-4e4f-9b7b-6c8b5b7707a5" />
+       <img width="200<img height="512" alt="Untitled369_20261227161246" src="https://github.com/user-attachments/assets/98526ffc-fc37-4e4f-9b7b-6c8b5b7707a5" />
       <br>
       <details> <summary>Info</summary> Rein 17yr he/him 583sx/sp sword enthusiast self proclaim Vampire (/Rajaiblis) . in most fandom, i lurk in every franchise. (MMO)RPG, horror and rhythm game enjoyer. found footage horror glazer, I'm in the index trust hermes pass me that prescript. Venomshank user. Angelica #1 glazer </details>
     </td>
   </tr>
 </table>
 
-<img width="1280" height="369" alt="Untitled310_20261122212544" src="https://github.com/user-attachments/assets/bb4d60ff-87c3-44da-aec6-126e989b9b40" />
+<img width="550" height="250" alt="Untitled370_20261227154705" src="https://github.com/user-attachments/assets/43b6d068-cdd6-48d3-9c0f-77e3bc88c1c8" />
 
 
 <div align="center">
